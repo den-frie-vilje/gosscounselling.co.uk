@@ -22,6 +22,10 @@
     {
       "q": "Why is therapy so expensive?",
       "a": "As a therapist I'm self-employed, so there's no sick pay or employee benefits. There's also the training and qualifications to pay for, and continuing professional development that never stops.\n\nThe session fee has to take account of my qualifications and what they cost, along with practical things like room hire and Zoom licences."
+    },
+    {
+      "q": "Why do you use an AI answerphone?",
+      "a": "I've started using Jodie AI for my answerphone, as it helps take calls when I am seeing clients. Using this service means I get a clearer idea of peoples contact details than the usual answerphone message, and can get back in touch with people quicker."
     }
   ]
 }
